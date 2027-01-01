@@ -1,0 +1,168 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "volume": "01",
+  "kind": "Weekend edition",
+  "previous": "2026-12-31-weekend",
+  "sections": [
+    {
+      "label": "01 / Remember the name",
+      "title": "Quentin Coleman",
+      "sub": "Illinois · Freshman guard",
+      "stats": [
+        [
+          "24",
+          "Points"
+        ],
+        [
+          "12",
+          "Rebounds"
+        ],
+        [
+          "28",
+          "Minutes"
+        ]
+      ],
+      "lines": [
+        "His second career double-double came against Seattle in front of a sold-out State Farm Center. Illinois won 99–76."
+      ],
+      "video": "1LA3eAA_1i0",
+      "source": "https://fightingillini.com/news/2026/12/30/mens-basketball-no-1-illinois-extends-win-streak-in-99-76-victory-over-seattle"
+    },
+    {
+      "label": "02 / Something’s happening",
+      "title": "Lincoln's hometown scorer",
+      "sub": "Braden Frager · Nebraska",
+      "stats": [
+        [
+          "103",
+          "Points in 3 games"
+        ],
+        [
+          "31",
+          "vs New Haven"
+        ],
+        [
+          "13–1",
+          "Nebraska"
+        ]
+      ],
+      "lines": [
+        "The Lincoln Southwest product broke Nebraska's three-game scoring record. Last season's sixth man now faces a top-five Michigan State team."
+      ],
+      "video": "_hhGtvMVD_c",
+      "source": "https://www.si.com/college/nebraska/basketball/frager-s-heater-continues-as-no-20-nebrasketball-stomps-new-haven-2026"
+    },
+    {
+      "label": "03 / The little guys",
+      "title": "32 road losses. Then this.",
+      "sub": "Air Force · Kam Sanders",
+      "stats": [
+        [
+          "98–95",
+          "OT win at Utah"
+        ],
+        [
+          "28",
+          "Points"
+        ],
+        [
+          "2.1",
+          "Seconds left on winner"
+        ]
+      ],
+      "lines": [
+        "Sanders scored Air Force's final 12 points. Utah's apparent tying heave was disallowed after hitting the shot clock. First power-conference win since 2007."
+      ],
+      "video": "B7fsHBf5zFY",
+      "source": "https://goairforcefalcons.com/news/2026/12/30/mens-basketball-kam-sanders-with-game-winning-three-in-overtime-to-lift-air-force-over-utah-98-95"
+    },
+    {
+      "label": "04 / Absurd stat lines",
+      "title": "42 points in a loss",
+      "sub": "Rodney Rice · USC",
+      "stats": [
+        [
+          "42",
+          "Points"
+        ],
+        [
+          "5",
+          "Assists"
+        ],
+        [
+          "55%",
+          "Of USC scoring"
+        ]
+      ],
+      "lines": [
+        "Back from injury, Rice scored more than half of USC's points in an 81–76 defeat at Purdue."
+      ],
+      "video": "6cwT1LJTpkI",
+      "source": "https://www.youtube.com/watch?v=6cwT1LJTpkI"
+    }
+  ],
+  "games": [
+    {
+      "title": "Georgia Tech at Syracuse",
+      "time": "Sat Jan 2 · 9 am PT · CW",
+      "teams": [
+        [
+          "Georgia Tech",
+          "8–7",
+          "59"
+        ],
+        [
+          "Syracuse",
+          "11–3",
+          "183"
+        ]
+      ],
+      "hook": "Syracuse has won nine of its last ten.",
+      "watch": "Ryan Moesch (6.4 APG, 2.29 SPG) vs Colby Garland (14.1 PPG).",
+      "source": "https://www.fubo.tv/news/ncaam/georgia-tech-vs-syracuse-where-to-watch-january-2-2027/"
+    },
+    {
+      "title": "USC at Indiana",
+      "time": "Sat Jan 2 · 11 am PT · NBCSN / Peacock",
+      "teams": [
+        [
+          "USC",
+          "13–2",
+          "30",
+          15
+        ],
+        [
+          "Indiana",
+          "14–0",
+          "84",
+          13
+        ]
+      ],
+      "hook": "Indiana's best start since its undefeated 1975–76 season.",
+      "watch": "Rodney Rice (42 last game) vs Darren Harris (14.9 PPG).",
+      "source": "https://www.fubo.tv/news/ncaam/usc-vs-indiana-where-to-watch-january-2-2027/"
+    },
+    {
+      "title": "Michigan State at Nebraska",
+      "time": "Sat Jan 2 · 12:45 pm PT · CBS",
+      "teams": [
+        [
+          "Michigan State",
+          "13–1",
+          "127",
+          5
+        ],
+        [
+          "Nebraska",
+          "13–1",
+          "158",
+          20
+        ]
+      ],
+      "hook": "Nebraska won last season's meeting 58–56.",
+      "watch": "Jeremy Fears Jr. (9.9 APG) vs Braden Frager (20.7 PPG).",
+      "source": "https://www.fubo.tv/news/ncaam/michigan-state-vs-nebraska-where-to-watch-january-2-2027/"
+    }
+  ]
+}
