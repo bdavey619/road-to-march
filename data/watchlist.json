@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "records": [
     {
       "id": "player-quentin-coleman",
@@ -10,11 +10,15 @@
       "stat": "24 pts · 12 reb vs Seattle",
       "story": "Freshman guard with a double-double in 28 minutes.",
       "next": "",
-      "nextDate": "2027-01-02",
+      "nextDate": "",
       "added": "2026-12-31",
       "appearances": [
         {
           "edition": "2026-12-31-weekend",
+          "video": "1LA3eAA_1i0"
+        },
+        {
+          "edition": "2027-01-01",
           "video": "1LA3eAA_1i0"
         }
       ]
@@ -33,6 +37,10 @@
         {
           "edition": "2026-12-31-weekend",
           "video": "_hhGtvMVD_c"
+        },
+        {
+          "edition": "2027-01-01",
+          "video": "_hhGtvMVD_c"
         }
       ]
     },
@@ -44,11 +52,15 @@
       "stat": "28 pts · OT winner at Utah",
       "story": "Ended a long road losing streak.",
       "next": "",
-      "nextDate": "2027-01-02",
+      "nextDate": "",
       "added": "2026-12-31",
       "appearances": [
         {
           "edition": "2026-12-31-weekend",
+          "video": "B7fsHBf5zFY"
+        },
+        {
+          "edition": "2027-01-01",
           "video": "B7fsHBf5zFY"
         }
       ]
@@ -67,6 +79,10 @@
         {
           "edition": "2026-12-31-weekend",
           "video": "6cwT1LJTpkI"
+        },
+        {
+          "edition": "2027-01-01",
+          "video": "6cwT1LJTpkI"
         }
       ]
     },
@@ -83,6 +99,10 @@
       "appearances": [
         {
           "edition": "2026-12-31-weekend",
+          "video": ""
+        },
+        {
+          "edition": "2027-01-01",
           "video": ""
         }
       ]
@@ -112,7 +132,7 @@
       "stat": "16 pts · 5 ast vs USC",
       "story": "Freshman guard featured in our pilot.",
       "next": "",
-      "nextDate": "2027-01-02",
+      "nextDate": "",
       "added": "2026-12-31",
       "appearances": [
         {
@@ -129,11 +149,15 @@
       "stat": "98–95 OT at Utah",
       "story": "98–95 OT at Utah",
       "next": "",
-      "nextDate": "2027-01-02",
+      "nextDate": "",
       "added": "2026-12-31",
       "appearances": [
         {
           "edition": "2026-12-31-weekend",
+          "video": ""
+        },
+        {
+          "edition": "2027-01-01",
           "video": ""
         }
       ]
@@ -152,6 +176,10 @@
         {
           "edition": "2026-12-31-weekend",
           "video": ""
+        },
+        {
+          "edition": "2027-01-01",
+          "video": ""
         }
       ]
     },
@@ -163,7 +191,7 @@
       "stat": "Six-game winning streak ended at Michigan State",
       "story": "Six-game winning streak ended at Michigan State",
       "next": "",
-      "nextDate": "2027-01-02",
+      "nextDate": "",
       "added": "2026-12-31",
       "appearances": [
         {
