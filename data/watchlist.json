@@ -1,0 +1,176 @@
+{
+  "season": "2026-27",
+  "updated": "2026-12-31",
+  "records": [
+    {
+      "id": "player-quentin-coleman",
+      "type": "player",
+      "name": "Quentin Coleman",
+      "school": "Illinois",
+      "stat": "24 pts · 12 reb vs Seattle",
+      "story": "Freshman guard with a double-double in 28 minutes.",
+      "next": "",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": "1LA3eAA_1i0"
+        }
+      ]
+    },
+    {
+      "id": "player-braden-frager",
+      "type": "player",
+      "name": "Braden Frager",
+      "school": "Nebraska",
+      "stat": "103 points in three games",
+      "story": "Lincoln's hometown scorer.",
+      "next": "Michigan State at Nebraska",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": "_hhGtvMVD_c"
+        }
+      ]
+    },
+    {
+      "id": "player-kam-sanders",
+      "type": "player",
+      "name": "Kam Sanders",
+      "school": "Air Force",
+      "stat": "28 pts · OT winner at Utah",
+      "story": "Ended a long road losing streak.",
+      "next": "",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": "B7fsHBf5zFY"
+        }
+      ]
+    },
+    {
+      "id": "player-rodney-rice",
+      "type": "player",
+      "name": "Rodney Rice",
+      "school": "USC",
+      "stat": "42 pts · 5 ast vs Purdue",
+      "story": "Scored more than half his team's points.",
+      "next": "USC at Indiana",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": "6cwT1LJTpkI"
+        }
+      ]
+    },
+    {
+      "id": "player-ryan-moesch",
+      "type": "player",
+      "name": "Ryan Moesch",
+      "school": "Syracuse",
+      "stat": "6.4 APG · 2.29 SPG",
+      "story": "Hometown guard featured in our viewing guide.",
+      "next": "Georgia Tech at Syracuse",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "player-jeremy-fears-jr",
+      "type": "player",
+      "name": "Jeremy Fears Jr.",
+      "school": "Michigan State",
+      "stat": "17 ast · 1 turnover vs Penn",
+      "story": "A point guard making everyone better.",
+      "next": "Michigan State at Nebraska",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-test",
+          "video": "MnuXuedJYQM"
+        }
+      ]
+    },
+    {
+      "id": "player-luke-ertel",
+      "type": "player",
+      "name": "Luke Ertel",
+      "school": "Purdue",
+      "stat": "16 pts · 5 ast vs USC",
+      "story": "Freshman guard featured in our pilot.",
+      "next": "",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31",
+          "video": "6cwT1LJTpkI"
+        }
+      ]
+    },
+    {
+      "id": "team-air-force",
+      "type": "team",
+      "name": "Air Force",
+      "school": "Mountain West",
+      "stat": "98–95 OT at Utah",
+      "story": "98–95 OT at Utah",
+      "next": "",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "team-nebraska",
+      "type": "team",
+      "name": "Nebraska",
+      "school": "Big Ten",
+      "stat": "13–1 in our weekend edition",
+      "story": "13–1 in our weekend edition",
+      "next": "Michigan State at Nebraska",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-weekend",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "team-penn",
+      "type": "team",
+      "name": "Penn",
+      "school": "Ivy League",
+      "stat": "Six-game winning streak ended at Michigan State",
+      "story": "Six-game winning streak ended at Michigan State",
+      "next": "",
+      "nextDate": "2027-01-02",
+      "added": "2026-12-31",
+      "appearances": [
+        {
+          "edition": "2026-12-31-test",
+          "video": ""
+        }
+      ]
+    }
+  ]
+}
