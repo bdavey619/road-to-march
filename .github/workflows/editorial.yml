@@ -1,0 +1,32 @@
+name: Validate and publish editorial data
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ['data/**', 'templates/**', 'scripts/**', '.github/workflows/editorial.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: editorial-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build.mjs
+      - run: node scripts/build.mjs --check
+      - name: Commit generated site
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'road-to-march[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html watchlist/index.html editions/
+          if ! git diff --cached --quiet; then
+            git commit -m "Build verified editorial data"
+            git push
+          fi
