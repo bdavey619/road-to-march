@@ -1,0 +1,3 @@
+# Editorial publishing
+
+Submit a new dated JSON file in `data/editions/` and update `data/watchlist.json` together. Copy the existing edition schema. Preserve stable profile IDs and prior appearances. Verify factual claims, sources and visual rights before submission; structural validation cannot establish truth or rights. Run `node scripts/build.mjs` and `node scripts/build.mjs --check`. Existing archive HTML is never overwritten. The workflow builds and commits generated pages on main; verify the actual hosting configuration separately (GitHub token commits may not trigger Pages builds). Do not announce publication until the public edition and Watchlist are checked.
